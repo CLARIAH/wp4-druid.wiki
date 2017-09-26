@@ -35,13 +35,24 @@ In addition to, or just to begin with, you can choose to add data from others to
 Next, type a name of the person you want to upload data from. Click the small grey arrow down to get a list of people registered with Druid. Then click on 'Name of the dataset' just below and select a dataset from the dropdown menu. Repeat this process if you want to import multiple datasets.
 
 ## Browsing your data
-The left pane provides you information on the status of your dataset, e.g. the number of graphs you imported.To get an overview of your data, click 'graphs' in the left pane and see which data you have uploaded and imported. By clicking on the name of the graph (in blue), you get an overview of that specific graph. 
+The left pane provides you information on the status of your dataset, e.g. the number of graphs you imported. To get an overview of your data, click 'graphs' in the left pane and see which data you have uploaded and imported. By clicking on the name of the graph (in blue), you get an overview of that specific graph. 
 
-To reduce the length of URI's double click on them and create prefixes. You can also 'slice' (subset) your data by moving a subject, predicate or object to the empty boxes on top. Subjects, predicates and objects, need not be moved to the empty boxes in their own column: e.g. you could move a predicate to the subject box, indicating you want to select that part of the data where the chose predicate is a subject.
+To reduce the length of URI's double click on them and create prefixes. You can also 'slice' (subset) your data by moving a subject, predicate or object to the empty boxes on top. Subjects, predicates and objects, need not be moved to the empty boxes in their own column: e.g. you could move a predicate to the subject box, indicating you want to select that part of the data where the chosen predicate is a subject.
+
+## Querying your data
+To query your data we first need to create a container. In the left panel click 'containers'. Next click the orange 'create container' button on top of the screen. A new window will popup:
+![Create container](https://github.com/CLARIAH/wp4-druid/blob/master/druid_create_container.png)
+
+Enter a name for your container and select a container type and container size. At the time of writing container type and size are fixed at respectively 'OpenLink Virtuoso' and 'Extra small'. Then click 'create container' (bottom right) to execute your selection for the container. You should see something similar to the image below:
+![Example container](https://github.com/CLARIAH/wp4-druid/blob/master/druid_example_container.png)
+
+You should see a small green blinking light, indicating the container is starting up. If the green 'light' stops blinking the container is ready for use and the text 'running' appears just right of the green 'light'. If you click on 'show controls' you are able to stop your container or even delete it if you no longer use it. Please, be considerate to the environment: stop your container if you are not using it.
+
+To run a query, click on the blue 'show' button to the right of your screen. This will take you to a [YASGUI](http://yasgui.org) instance. YASGUI is very friendly SPARQL editor, because it, for example, helps you detecting errors and adds common prefixes. The screen will contain a basic query. To execute the query, click on the black and white button on the top right:
+![Yasgui in Druid](https://github.com/CLARIAH/wp4-druid/blob/master/druid_yasgui.png)
 
 
-
-
-# Miscellaneous features
+# Miscellaneous features (to be completed)
 ## User Settings
 ## Creating an organization
+## API calls
