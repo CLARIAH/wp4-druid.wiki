@@ -21,12 +21,17 @@ When done you click 'add dataset' in the lower right corner to confirm your choi
 
 
 ## Uploading your own data
-After you have clicked on 'add dataset' you will be presented the following screen: ![Uploading files](https://github.com/CLARIAH/wp4-druid/blob/master/druid_upload_files.png)
+After you have clicked on 'add dataset' you will be presented the following screen:
+![Uploading files](https://github.com/CLARIAH/wp4-druid/blob/master/druid_upload_files.png)
 
-Click the 'upload files' button to upload your triples and choose a single or multiple files to upload. While uploading the big cloud on the left will turn blue to indicate upload progression. Next you can decide to upload more files or 'start' the unpacking and indexing process. If you uploaded the wrong files you can click 'clear files' at this stage, otherwise click 'start' to continue the process. Depending on the size of your data you will again see the unpacking and indexing icons turn blue to indicate progression. With very small data you might miss this step and you'll immediately see the result of your upload:![Dataset view](https://github.com/CLARIAH/wp4-druid/blob/master/druid_dataset_view.png)
+Click the 'choose files' button to upload your triples and select a single or multiple files to upload. While uploading the cloud with arrow icon will turn blue to indicate upload progression. 
+Next you can decide to upload more files or 'start' the unpacking and indexing process. If you uploaded the wrong files you can click 'clear files' at this stage, otherwise click 'start' to continue the process. Depending on the size of your data you will again see the unpacking and indexing icons turn blue to indicate progression. With very small data you might miss this step and you'll immediately see the result of your upload:
+![Dataset view](https://github.com/CLARIAH/wp4-druid/blob/master/druid_dataset_view.png)
 
-## Importing data from others on the web
+## Importing data from others on Druid
+In addition to, or just to begin with, you can choose to add data from others to your dataset. In the left pane, click imports:
 
+Next, type a name of the person you want to upload data from. Click the small grey arrow down to get a list of people registered with Druid. Then click on 'Name of the dataset' just below and select a dataset from the dropdown menu. Repeat this process
 
 # Creating an organization
 ## Datasets
