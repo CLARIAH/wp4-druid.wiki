@@ -24,19 +24,24 @@ When done you click 'add dataset' in the lower right corner to confirm your choi
 After you have clicked on 'add dataset' you will be presented the following screen:
 ![Uploading files](https://github.com/CLARIAH/wp4-druid/blob/master/druid_upload_files.png)
 
-Click the 'choose files' button to upload your triples and select a single or multiple files to upload. While uploading the cloud with arrow icon will turn blue to indicate upload progression. 
+Click the 'choose files' button to upload your triples and select a single or multiple files to upload. You can upload .ttl, .nq files and basically any other file extension from the turtle family, both compressed and uncompressed. While uploading the cloud with arrow icon will turn blue to indicate upload progression. 
 Next you can decide to upload more files or 'start' the unpacking and indexing process. If you uploaded the wrong files you can click 'clear files' at this stage, otherwise click 'start' to continue the process. Depending on the size of your data you will again see the unpacking and indexing icons turn blue to indicate progression. With very small data you might miss this step and you'll immediately see the result of your upload:
 ![Dataset view](https://github.com/CLARIAH/wp4-druid/blob/master/druid_dataset_view.png)
 
 ## Importing data from others on Druid
 In addition to, or just to begin with, you can choose to add data from others to your dataset. In the left pane, click imports:
+![Importing datasets from others](https://github.com/CLARIAH/wp4-druid/blob/master/druid_import.png)
 
-Next, type a name of the person you want to upload data from. Click the small grey arrow down to get a list of people registered with Druid. Then click on 'Name of the dataset' just below and select a dataset from the dropdown menu. Repeat this process
+Next, type a name of the person you want to upload data from. Click the small grey arrow down to get a list of people registered with Druid. Then click on 'Name of the dataset' just below and select a dataset from the dropdown menu. Repeat this process if you want to import multiple datasets.
 
-# Creating an organization
-## Datasets
+## Browsing your data
+The left pane provides you information on the status of your dataset, e.g. the number of graphs you imported.To get an overview of your data, click 'graphs' in the left pane and see which data you have uploaded and imported. By clicking on the name of the graph (in blue), you get an overview of that specific graph. 
+
+To reduce the length of URI's double click on them and create prefixes. You can also 'slice' (subset) your data by moving a subject, predicate or object to the empty boxes on top. Subjects, predicates and objects, need not be moved to the empty boxes in their own column: e.g. you could move a predicate to the subject box, indicating you want to select that part of the data where the chose predicate is a subject.
 
 
 
-# User Settings
 
+# Miscellaneous features
+## User Settings
+## Creating an organization
