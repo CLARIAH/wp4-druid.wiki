@@ -1,5 +1,5 @@
 # Why Druid?
-Researchers in social economic history often store their data on their personal computers, making it very hard to share datasets. In CLARIAH we transpose those datasets to Linked Data and save them on Druid. Druid is of interest to you, if you want to extract data from existing Linked Data or if you want to upload your own Linked Data and connect it to other Linked Data(sets). Druid is like a triple store (a server), but allows for bigger storage and quicker retrieval than most other triple stores. Druid is connected to Anansi, allowing general purpose datasets to be retrieved through Anansi. 
+Researchers in social economic history often store data on their personal computers, making it very hard to share datasets. In CLARIAH we transpose those datasets to Linked Data and save them on Druid. Druid is of interest to you, if you want to extract data from existing Linked Data or if you want to upload your own Linked Data and connect it to other Linked Data(sets). Druid is like a triple store (a server), but allows for bigger storage and quicker retrieval than most other triple stores. Druid is connected to Anansi, allowing general purpose datasets to be retrieved through Anansi. 
 
 # Getting started
 To get started, browse to (https://druid.datalegend.net)[https://druid.datalegend.net/]
@@ -17,13 +17,21 @@ You will also need to decide who can access your dataset:
 * Private: only those who you have given explicit access, have access to the dataset
 * Internal: any person registered with Druid has access
 * Public: anyone browsing Druid has access
-When done you click 'add dataset' in the lower right corner to confirm your choices
+When done you click 'add dataset' in the lower right corner to confirm your choices.
 
 
+## Uploading your own data
+After you have clicked on 'add dataset' you will be presented the following screen: ![Uploading files](https://github.com/CLARIAH/wp4-druid/blob/master/druid_upload_files.png)
 
-# own data
-# import data
+Click the 'upload files' button to upload your triples and choose a single or multiple files to upload. While uploading the big cloud on the left will turn blue to indicate upload progression. Next you can decide to upload more files or 'start' the unpacking and indexing process. If you uploaded the wrong files you can click 'clear files' at this stage, otherwise click 'start' to continue the process. Depending on the size of your data you will again see the unpacking and indexing icons turn blue to indicate progression. With very small data you might miss this step and you'll immediately see the result of your upload:![Dataset view](https://github.com/CLARIAH/wp4-druid/blob/master/druid_dataset_view.png)
+
+## Importing data from others on the web
 
 
 # Creating an organization
 ## Datasets
+
+
+
+# User Settings
+
