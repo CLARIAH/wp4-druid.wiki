@@ -44,7 +44,7 @@ To query your data we first need to create a container. In the left panel click 
 ![Create container](https://github.com/CLARIAH/wp4-druid/blob/master/druid_create_container.png)
 
 Enter a name for your container and select a container type and container size. At the time of writing container type and size are fixed at respectively 'OpenLink Virtuoso' and 'Extra small'. Then click 'create container' (bottom right) to execute your selection for the container. You should see something similar to the image below:
-![Example container](https://github.com/CLARIAH/wp4-druid/blob/master/druid_example_container.png)
+![Example container](https://github.com/CLARIAH/wp4-druid/blob/master/druid_container_example.png)
 
 You should see a small green blinking light, indicating the container is starting up. If the green 'light' stops blinking the container is ready for use and the text 'running' appears just right of the green 'light'. If you click on 'show controls' you are able to stop your container or even delete it if you no longer use it. Please, be considerate to the environment: stop your container if you are not using it.
 
