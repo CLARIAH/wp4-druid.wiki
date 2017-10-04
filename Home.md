@@ -7,6 +7,8 @@ To get started, browse to [https://druid.datalegend.net](https://druid.datalegen
 ## Register (on first use only)
 The first time you visit Druid, you'll have to register. ![Druid register](https://github.com/CLARIAH/wp4-druid/blob/master/druid_register.png) Enter an account name (your name or a nickname), your email address and a password, and click register. 
 
+If you get a response, such as `The domain of this email address does not belong to a registered customer.`, please request an account via richard<dot>zijdeman<at>iisg.nl. 
+
 ## Login (2nd and subsequent uses)
 If you created a login (see above) you can use your credentials to login to Druid. ![Druid Login](https://github.com/CLARIAH/wp4-druid/blob/master/druid_login.png) After login you should see something like below. On top it should list your account name and below that it will list any datasets you created. ![Druid datasets](https://github.com/CLARIAH/wp4-druid/blob/master/druid_datasets.png)
 
